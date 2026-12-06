@@ -1,7 +1,13 @@
 .DS_Store
 **/.DS_Store
+__pycache__/
+*.py[cod]
 .venv/
-Checkpoint 2/data/
-Checkpoint 2/landed/
-Checkpoint 2/state/
-WhatsApp Image 2026-11-04 at 18.29.30.jpeg
+data/
+landed/
+state/
+target/
+dbt_packages/
+logs/
+*.duckdb
+*.duckdb.wal
