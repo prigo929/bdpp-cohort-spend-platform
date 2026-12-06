@@ -4,9 +4,8 @@
 **Academic Program:** Master SDBIS, Faculty of Economics and Business Administration (FEAA), Alexandru Ioan Cuza University of Iași  
 **Lecturer:** Ionuț Hrubaru, PhD  
 **Project Team:**
-* **Prigoreanu Alin-Gabriel** (Architecture design, DuckDB pipeline, dbt modeling)
-* **Bîrgovan A. Mihai-Daniel** (PostgreSQL ingestion, MinIO extraction)
-* **Schipor Ana-Maria** (Data quality testing, dimensional modeling)  
+* **Prigoreanu Alin-Gabriel** (Architecture design, DuckDB pipeline, dimensional & dbt modeling)
+* **Bîrgovan A. Mihai-Daniel** (PostgreSQL ingestion, MinIO extraction, data quality testing)  
 **Project:** Customer Cohort Spend Evolution (Q1 Mini Data Platform)  
 **Deliverable Scope:** Storage Layer Architecture & Technical Decision Defense (Formative evaluation, half-laboratory, no slides, no running code required yet, individual oral defense).
 

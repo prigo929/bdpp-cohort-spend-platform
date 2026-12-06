@@ -2,7 +2,7 @@
 -- SDBIS Master's Programme · Big Data: Persistence Systems & Languages
 -- Checkpoint 1: Storage Layer Design Calculations for Question 1
 -- Team: Q01 (Customer Cohort Spend Evolution)
--- Authors: Prigoreanu Alin-Gabriel, Bîrgovan A. Mihai-Daniel, Schipor Ana-Maria
+-- Authors: Prigoreanu Alin-Gabriel, Bîrgovan A. Mihai-Daniel
 -- ============================================================================
 -- Run this script in DuckDB against the baseline dataset:
 --     docker compose exec lab duckdb

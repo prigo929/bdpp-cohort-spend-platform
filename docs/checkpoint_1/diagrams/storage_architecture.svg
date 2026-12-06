@@ -30,8 +30,8 @@
   <!-- TEAM MEMBERS BADGE (WELL PADDED) -->
   <rect x="920" y="38" width="545" height="80" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1"/>
   <text x="938" y="59" font-size="11" font-weight="bold" fill="#38bdf8">PROJECT TEAM (MASTER SDBIS):</text>
-  <text x="938" y="79" font-size="12" fill="#e2e8f0">&#8226; <tspan font-weight="bold" fill="#ffffff">Prigoreanu Alin-Gabriel</tspan> (Architecture &amp; dbt Modeling)</text>
-  <text x="938" y="98" font-size="12" fill="#e2e8f0">&#8226; <tspan font-weight="bold" fill="#ffffff">B&#238;rgovan A. Mihai-Daniel</tspan> (Ingest) &#8226; <tspan font-weight="bold" fill="#ffffff">Schipor Ana-Maria</tspan> (Tests &amp; Quality)</text>
+  <text x="938" y="79" font-size="12" fill="#e2e8f0">&#8226; <tspan font-weight="bold" fill="#ffffff">Prigoreanu Alin-Gabriel</tspan> (Architecture, Dimensional &amp; dbt Modeling)</text>
+  <text x="938" y="98" font-size="12" fill="#e2e8f0">&#8226; <tspan font-weight="bold" fill="#ffffff">B&#238;rgovan A. Mihai-Daniel</tspan> (Ingestion, MinIO &amp; Data Quality)</text>
 
   <!-- 1. LEFT COLUMN: POSTGRESQL SOURCE (OLTP) -->
   <g filter="url(#glow)">
