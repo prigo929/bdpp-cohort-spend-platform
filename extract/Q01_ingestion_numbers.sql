@@ -1,12 +1,16 @@
--- Q01_ingestion_numbers.sql: verificare raw zone MinIO + audit refunds + calcul volume 1x si 100x
+-- extract/Q01_ingestion_numbers.sql: verificare raw zone MinIO + audit refunds + calcul volume 1x si 100x
+-- Rulare din radacina repo-ului:
+--   duckdb < extract/Q01_ingestion_numbers.sql
 
 LOAD httpfs;
+
+SET VARIABLE minio_endpoint = coalesce(nullif(getenv('MINIO_ENDPOINT'), ''), 'localhost:59000');
 
 CREATE OR REPLACE SECRET minio (
     TYPE s3,
     KEY_ID 'minioadmin',
     SECRET 'minioadmin',
-    ENDPOINT 'localhost:59000',
+    ENDPOINT (getvariable('minio_endpoint')),
     URL_STYLE 'path',
     USE_SSL false
 );
